@@ -1,0 +1,6 @@
+{
+  "name": "Muñeca Brava — Academia de Español",
+  "description": "Plataforma educativa interactiva para aprender español (A2–B2) con los Capítulos 23 y 24 de Muñeca Brava, subtítulos sincronizados con traducción al armenio oriental, gramática, español argentino y 15 juegos por capítulo.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
